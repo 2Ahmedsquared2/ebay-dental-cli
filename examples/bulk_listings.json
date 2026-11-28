@@ -1,0 +1,40 @@
+[
+  {
+    "photos": ["photo1.jpg", "photo2.jpg"],
+    "starting_price": 29.99,
+    "sku": "DENTAL-001",
+    "duration": "DAYS_7"
+  },
+  {
+    "photos": ["item_a.jpg"],
+    "starting_price": 150.00,
+    "reserve_price": 200.00,
+    "buy_it_now_price": 275.00,
+    "sku": "DENTAL-002",
+    "duration": "DAYS_10"
+  },
+  {
+    "photos": ["gloves.jpg"],
+    "starting_price": 19.99,
+    "sku": "DENTAL-003",
+    "duration": "DAYS_7",
+    "description_override": "Nitrile Exam Gloves - Box of 100",
+    "expiry": "2027-12-31"
+  },
+  {
+    "photos": ["handpiece.jpg", "handpiece2.jpg"],
+    "starting_price": 499.99,
+    "reserve_price": 650.00,
+    "buy_it_now_price": 850.00,
+    "sku": "DENTAL-004",
+    "duration": "DAYS_10",
+    "title_override": "NSK Pana Max Handpiece"
+  },
+  {
+    "photos": ["scaler.jpg"],
+    "starting_price": 89.99,
+    "sku": "DENTAL-005",
+    "duration": "DAYS_7",
+    "title_override": "Hu-Friedy Scaler Set"
+  }
+]

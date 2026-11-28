@@ -1,0 +1,6 @@
+photos,starting_price,reserve_price,buy_it_now_price,sku,duration,title_override,description_override,expiry
+photo1.jpg;photo2.jpg,29.99,,,DENTAL-001,DAYS_7,,,
+item_a.jpg,150.00,200.00,275.00,DENTAL-002,DAYS_10,,,
+gloves.jpg,19.99,,,DENTAL-003,DAYS_7,,"Nitrile Exam Gloves - Box of 100",2027-12-31
+handpiece.jpg;handpiece2.jpg,499.99,650.00,850.00,DENTAL-004,DAYS_10,NSK Pana Max Handpiece,,
+scaler.jpg,89.99,,,DENTAL-005,DAYS_7,Hu-Friedy Scaler Set,,

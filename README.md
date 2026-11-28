@@ -12,6 +12,10 @@ AI-powered command-line tool for selling dental supplies on eBay using official 
 - **Dental-Specific Validation**: Flags restricted items (prescription devices, anesthetics, needles, implants, X-ray units, amalgam) and checks expiration dates for consumables
 - **Business Policies**: Account API helpers for fulfillment, payment, return policies, and merchant locations
 
+## Handoff
+
+If you are a new Grok Bot, or the dental-supply reseller taking this project over, start with [HANDOFF.md](HANDOFF.md). It links to operating guidelines and copy-paste prompts in [`handoff/`](handoff/PROMPTS.md).
+
 ## Requirements
 
 - Python 3.11+

@@ -30,6 +30,11 @@ ENV/
 ebay_tokens.json
 *.pem
 *.key
+.env.*
+!.env.example
+credentials.json
+*credentials*.json
+.aws/credentials
 
 # IDE
 .vscode/
